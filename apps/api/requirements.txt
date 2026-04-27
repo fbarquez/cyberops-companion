@@ -20,7 +20,7 @@ pydantic-settings>=2.1.0
 email-validator>=2.1.0
 
 # Redis (for caching and sessions)
-redis>=5.0.1
+redis>=7.4.0
 aioredis>=2.0.1
 
 # Celery (for background tasks)
